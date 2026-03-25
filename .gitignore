@@ -8,5 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
-/*.png
-/*.csv
+
+# Generated outputs
+*.png
+*.csv
+doc/image/*.png
